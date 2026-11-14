@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  <!-- 主题初始化：必须在样式表之前执行，否则会闪一下默认色 -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', saved || sys);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
@@ -23,6 +35,9 @@
         <a href="{{ page.url | relative_url }}">中</a> /
         <a href="{{ page.url_en | default: '/' | relative_url }}">EN</a>
       </span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+        <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
     </nav>
   </div>
 </header>
@@ -41,6 +56,39 @@
     </p>
   </div>
 </footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var mql = window.matchMedia('(prefers-color-scheme: light)');
+
+    function apply(theme, persist) {
+      document.documentElement.setAttribute('data-theme', theme);
+      btn.setAttribute('aria-label', theme === 'light' ? '切换到深色主题' : '切换到浅色主题');
+      btn.setAttribute('title', theme === 'light' ? '切换到深色主题' : '切换到浅色主题');
+      if (persist) {
+        try { localStorage.setItem('theme', theme); } catch (e) {}
+      }
+    }
+
+    apply(document.documentElement.getAttribute('data-theme') || 'dark', false);
+
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      apply(next, true);
+    });
+
+    // 没手动选过时，跟随系统变化
+    var onSys = function (e) {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (err) {}
+      if (!saved) apply(e.matches ? 'light' : 'dark', false);
+    };
+    if (mql.addEventListener) mql.addEventListener('change', onSys);
+    else if (mql.addListener) mql.addListener(onSys);
+  })();
+</script>
 
 </body>
 </html>
