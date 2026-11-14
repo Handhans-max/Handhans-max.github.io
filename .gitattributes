@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+deploy.bat text eol=crlf
