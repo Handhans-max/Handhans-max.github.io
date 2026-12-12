@@ -5,8 +5,8 @@
 # ============================================================
 
 title: "Meng Han · 韩猛"
-tagline: "Building foundation models at StepFun. Recruiting."
-description: "韩猛 · 阶跃星辰 · 基座大模型/Infra 招聘。技术笔记、招聘侧记、行业思考。"
+tagline: "Technical recruiting for foundation models and infrastructure."
+description: "韩猛 · 阶跃星辰技术招聘 · 基座大模型与 Infra。关注技术团队、人才与研究。"
 url: "https://handhans-max.github.io"
 baseurl: ""
 lang: zh
@@ -18,7 +18,7 @@ author:
   name: "Meng Han"
   name_cn: "韩猛"
   alias: "小猛"
-  title: "Technical Recruiter · 基座大模型 / Infra"
+  title: "Technical Recruiter · Foundation Models / Infra"
   company: "StepFun 阶跃星辰"
   company_en: "StepFun"
   location: "Beijing, China · 北京"
@@ -37,11 +37,11 @@ hiring:
   title_zh: "我在招什么人"
   title_en: "Who I'm hiring"
   intro_zh: |
-    我在阶跃星辰负责基座大模型与 Infra 方向的技术招聘。
-    如果你在做大模型、系统或安全方向的研究与工程，欢迎直接联系我。
+    我在阶跃星辰负责基座大模型与 Infra 方向的技术招聘，长期寻找能把研究做深、把系统做稳的人。
+    如果你在做模型、系统、数据或智能体，欢迎直接联系我。
   intro_en: |
-    I lead technical recruiting for foundation models and infrastructure at StepFun.
-    If you work on large models, systems, or safety — research or engineering — reach out.
+    I recruit technical talent for foundation models and infrastructure at StepFun.
+    If you work on models, systems, data, or agents — in research or engineering — reach out.
   directions:
     - name_zh: "基座模型"
       name_en: "Foundation Models"

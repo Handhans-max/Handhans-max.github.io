@@ -26,18 +26,18 @@ url: /en/
 <section id="about" class="section">
   <h2>About</h2>
   <div class="prose">
-    <p>I lead technical recruiting for foundation models and infrastructure at StepFun.</p>
-    <p>Before StepFun, I owned algorithm and infrastructure recruiting for Meituan's <strong>LongCat</strong> foundation model team; earlier I worked on technical talent at ByteDance and Xiaohongshu. Always internet and AI companies, watching the same pool of people.</p>
+    <p>I recruit technical talent for foundation models and infrastructure at StepFun, working closely with people building models, systems, data, and agents.</p>
+    <p>Before StepFun, I recruited for Meituan's <strong>LongCat</strong> foundation model team; earlier I worked on technical talent at ByteDance and Xiaohongshu. For the past several years, I have worked alongside technical teams in AI and internet companies.</p>
     <p>Recognized as Meituan's <strong>Benchmark Recruiting Manager</strong> (2024) and Xiaohongshu's <strong>HR Team Best Potential Award</strong> (2021).</p>
-    <p>I believe AGI is coming. I don't know if it's three years away or ten, but the direction is certain. Since it's going to happen, I want to stand close to it.</p>
-    <p>Most of my time goes into matching technical directions with talent supply: reading papers, tracking team roadmaps, and mapping how frontier model teams are staffed. This blog is where I write down what I see along the way.</p>
+    <p>I believe AGI is coming. No one knows exactly when, but if the direction is real, it is worth staying close to the people doing the work.</p>
+    <p>Most of my time goes into understanding technical directions, finding the right people, and making the important questions clear on both sides. This blog is where I write about the teams, talent, and industry shifts I see along the way.</p>
   </div>
 </section>
 
 <section id="notes" class="section">
   <h2>Field Notes on Recruiting</h2>
   <div class="prose">
-    <p>What I see standing next to the front line. Not technical analysis — the <strong>supply side of people</strong>: who is building, where they come from, what they cost, how to find them.</p>
+    <p>What I see standing next to technical teams. Not paper summaries, but <strong>talent and organization</strong>: who is building, how teams are assembled, why people move, and how recruiting actually works.</p>
   </div>
   <div class="notes-grid">
     <div class="note-card">
