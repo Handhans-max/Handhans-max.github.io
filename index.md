@@ -34,6 +34,14 @@ url_en: /en/
   </div>
 </section>
 
+<section id="ai-tools" class="section">
+  <h2>招聘与 AI 工具</h2>
+  <div class="prose">
+    <p>我也在尝试重新设计招聘这件事。和 AI 一起，我们做了人才搜索、研究、评估、触达和跟进工具，把一些原本靠人工检索、复制和维护的工作接进了招聘流程。</p>
+    <p>AI 没有替我做判断，但它让我能更快地理解一个方向、找到合适的人，也让招聘工作从“凭经验找人”逐渐变成一套可以积累和迭代的系统。</p>
+  </div>
+</section>
+
 <section id="notes" class="section">
   <h2>招聘侧记</h2>
   <div class="prose">

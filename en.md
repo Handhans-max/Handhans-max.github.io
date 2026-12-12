@@ -34,6 +34,14 @@ url: /en/
   </div>
 </section>
 
+<section id="ai-tools" class="section">
+  <h2>AI Tools for Recruiting</h2>
+  <div class="prose">
+    <p>I am also trying to redesign how recruiting works. Together with AI, we have built tools for talent search, research, evaluation, outreach, and follow-up, bringing work that once depended on manual searching, copying, and maintenance into the recruiting workflow.</p>
+    <p>AI does not replace judgment. It helps me understand a direction faster, find the right people, and turn recruiting from experience-driven work into a system that can be accumulated and improved.</p>
+  </div>
+</section>
+
 <section id="notes" class="section">
   <h2>Field Notes on Recruiting</h2>
   <div class="prose">
